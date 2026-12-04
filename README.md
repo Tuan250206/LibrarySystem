@@ -37,5 +37,5 @@ Nhờ đó, hệ thống nâng cao hiệu quả quản lý, giảm thiểu sai s
 1. **Yêu cầu:** Máy tính có trình duyệt hiện đại (Chrome, Firefox, Edge...)  
 2. **Clone project:**
     ```sh
-    git clone https://github.com/Tuan250206/He-thong-thu-vien.git
+    git clone [https://github.com/Tuan250206/He-thong-thu-vien.git](https://github.com/Tuan250206/LibrarySystem.git)
     ```
